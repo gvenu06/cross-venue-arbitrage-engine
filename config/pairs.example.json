@@ -1,0 +1,32 @@
+{
+  "pairs": [
+    {
+      "kalshi": {
+        "id": "KXBTCMAXY-25-DEC31-100000",
+        "title": "Will Bitcoin be above $100,000 on Dec 31?",
+        "rules": {"subject": "Bitcoin", "metric": "price USD", "comparator": ">", "threshold": 100000,
+                  "source": "CF Benchmarks BRTI", "resolves_at": 1767225600, "inclusive": false}
+      },
+      "polymarket": {
+        "id": "REPLACE_WITH_YES_TOKEN_ID",
+        "title": "Bitcoin above $100k on December 31?",
+        "rules": {"subject": "Bitcoin", "metric": "price USD", "comparator": ">", "threshold": 100000,
+                  "source": "Binance BTCUSDT 1m close", "resolves_at": 1767225600, "inclusive": false}
+      }
+    },
+    {
+      "kalshi": {
+        "id": "KXFEDDECISION-25DEC-H0",
+        "title": "Fed holds rates in December",
+        "rules": {"subject": "Federal Reserve", "metric": "target rate change", "comparator": "=", "threshold": 0,
+                  "source": "FOMC statement", "resolves_at": 1765994400}
+      },
+      "polymarket": {
+        "id": "REPLACE_WITH_YES_TOKEN_ID",
+        "title": "Fed decision in December: no change",
+        "rules": {"subject": "Federal Reserve", "metric": "target rate change", "comparator": "=", "threshold": 0,
+                  "source": "FOMC statement", "resolves_at": 1765994400}
+      }
+    }
+  ]
+}
